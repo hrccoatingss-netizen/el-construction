@@ -1,93 +1,61 @@
 import type { Metadata } from "next";
+import { Space_Grotesk, Inter } from "next/font/google";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import "./globals.css";
 
+const spaceGrotesk = Space_Grotesk({
+  subsets: ["latin"],
+  variable: "--font-heading",
+  display: "swap",
+});
+
+const inter = Inter({
+  subsets: ["latin"],
+  variable: "--font-sans",
+  display: "swap",
+});
+
 export const metadata: Metadata = {
-  title:
-    "E.L. Construction LLC - Painting & Remodeling in Kansas City, MO | 12+ Years",
+  title: "C1 Productions | Sports Content Creator Marketplace",
   description:
-    "E.L. Construction LLC provides professional painting, remodeling, deck staining, drywall repair, and general contracting in Kansas City, MO. BBB A+ rated, EPA Lead-Safe Certified, 12+ years of experience. Call (816) 868-2299.",
+    "The marketplace connecting athletes, teams, and brands with the best sports content creators in your area. Browse portfolios, compare pricing, and book instantly.",
   keywords:
-    "painting Kansas City, remodeling Kansas City, deck staining, drywall repair, general contractor Kansas City MO, EPA lead certified painter, interior painting, exterior painting",
+    "sports content creator, athlete videographer, sports photographer, content creator marketplace, book sports videographer, game day highlights, training videos, sports reels",
   openGraph: {
-    title: "E.L. Construction LLC - Painting & Remodeling in Kansas City, MO",
+    title: "C1 Productions | Book Top Sports Content Creators",
     description:
-      "Professional painting, remodeling & general contracting. BBB A+ rated, EPA Lead-Safe Certified. 12+ years serving Kansas City. Call (816) 868-2299.",
-    url: "https://elconstructionkc.com",
-    siteName: "E.L. Construction LLC",
+      "The marketplace connecting athletes, teams, and brands with the best sports content creators in your area. Browse, compare, and book instantly.",
+    url: "https://c1productions.com",
+    siteName: "C1 Productions",
     locale: "en_US",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "E.L. Construction LLC - Kansas City Painting & Remodeling",
+    title: "C1 Productions | Sports Content Creator Marketplace",
     description:
-      "BBB A+ rated painting & remodeling. EPA Lead-Safe Certified. 12+ years in KC. Call (816) 868-2299.",
+      "Connect with top sports content creators. Browse portfolios, compare pricing, and book instantly.",
   },
   robots: {
     index: true,
     follow: true,
   },
   alternates: {
-    canonical: "https://elconstructionkc.com",
+    canonical: "https://c1productions.com",
   },
 };
 
-const localBusinessJsonLd = {
+const organizationJsonLd = {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "@id": "https://elconstructionkc.com/#business",
-  name: "E.L. Construction LLC",
+  "@type": "Organization",
+  "@id": "https://c1productions.com/#organization",
+  name: "C1 Productions",
   description:
-    "Professional painting, remodeling, deck staining, drywall repair, and general contracting services in Kansas City, MO. BBB A+ rated with 2 EPA Certified Lead Renovators on staff.",
-  url: "https://elconstructionkc.com",
-  telephone: "+1-816-868-2299",
-  foundingDate: "2013-10",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "5559 NW Barry Rd",
-    addressLocality: "Kansas City",
-    addressRegion: "MO",
-    postalCode: "64154",
-    addressCountry: "US",
-  },
-  geo: {
-    "@type": "GeoCoordinates",
-    latitude: 39.2461,
-    longitude: -94.6308,
-  },
-  areaServed: [
-    { "@type": "City", name: "Kansas City, MO" },
-    { "@type": "AdministrativeArea", name: "Platte County" },
-    { "@type": "AdministrativeArea", name: "Clay County" },
-    { "@type": "City", name: "Gladstone, MO" },
-    { "@type": "City", name: "Parkville, MO" },
-    { "@type": "City", name: "North Kansas City, MO" },
-  ],
-  hasCredential: [
-    {
-      "@type": "EducationalOccupationalCredential",
-      credentialCategory: "EPA Lead-Safe Certification",
-      name: "EPA Certified Lead Renovator",
-    },
-  ],
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "5.0",
-    bestRating: "5",
-    worstRating: "1",
-    ratingCount: "25",
-    reviewCount: "25",
-  },
-  priceRange: "$$",
-  openingHoursSpecification: {
-    "@type": "OpeningHoursSpecification",
-    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-    opens: "07:00",
-    closes: "18:00",
-  },
-  sameAs: [],
+    "The marketplace connecting athletes, teams, and brands with the best sports content creators in your area.",
+  url: "https://c1productions.com",
+  sameAs: ["https://instagram.com/c1.prod"],
+  foundingDate: "2026",
 };
 
 export default function RootLayout({
@@ -96,16 +64,16 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${spaceGrotesk.variable} ${inter.variable}`}>
       <head>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(localBusinessJsonLd),
+            __html: JSON.stringify(organizationJsonLd),
           }}
         />
       </head>
-      <body className="min-h-screen flex flex-col">
+      <body className="min-h-screen flex flex-col bg-primary">
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />

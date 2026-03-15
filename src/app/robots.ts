@@ -8,6 +8,6 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
       },
     ],
-    sitemap: "https://elconstructionkc.com/sitemap.xml",
+    sitemap: "https://c1productions.com/sitemap.xml",
   };
 }

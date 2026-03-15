@@ -19,14 +19,14 @@ export default function FAQAccordion({ items }: FAQAccordionProps) {
       {items.map((item, index) => (
         <div
           key={index}
-          className="bg-white rounded-xl border border-gray-200 overflow-hidden transition-shadow hover:shadow-md"
+          className="bg-surface-dark rounded-xl border border-white/10 overflow-hidden transition-all hover:border-white/20"
         >
           <button
             className="w-full text-left px-6 py-5 flex items-center justify-between gap-4"
             onClick={() => setOpenIndex(openIndex === index ? null : index)}
             aria-expanded={openIndex === index}
           >
-            <span className="font-semibold text-text-dark pr-4">
+            <span className="font-semibold text-white pr-4">
               {item.question}
             </span>
             <svg
@@ -50,7 +50,7 @@ export default function FAQAccordion({ items }: FAQAccordionProps) {
               openIndex === index ? "max-h-96" : "max-h-0"
             }`}
           >
-            <p className="px-6 pb-5 text-gray-600 leading-relaxed">
+            <p className="px-6 pb-5 text-white/60 leading-relaxed">
               {item.answer}
             </p>
           </div>

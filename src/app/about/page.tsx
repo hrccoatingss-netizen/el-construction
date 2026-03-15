@@ -1,82 +1,85 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import ContactForm from "@/components/ContactForm";
 
 export const metadata: Metadata = {
-  title: "About E.L. Construction LLC | Kansas City Painting & Remodeling Since 2013",
+  title: "About C1 Productions | The Vision Behind the Platform",
   description:
-    "Learn about E.L. Construction LLC, owned by Josh and Melissa Toye. 12+ years serving Kansas City with painting, remodeling, and general contracting. BBB A+ rated, EPA Lead-Safe Certified.",
+    "C1 Productions is building the go-to marketplace for sports content creators and athletes. Learn about our mission to bridge the gap between creators and clients.",
 };
 
 export default function AboutPage() {
   return (
     <>
       {/* Hero */}
-      <section className="bg-primary text-white py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="bg-primary relative overflow-hidden py-24">
+        <div className="absolute inset-0 grid-pattern" />
+        <div className="absolute top-1/3 right-1/4 w-72 h-72 bg-accent/5 rounded-full blur-3xl" />
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-3xl">
             <span className="text-accent font-semibold text-sm uppercase tracking-wider">
               About Us
             </span>
-            <h1 className="text-4xl sm:text-5xl font-black mt-2 mb-6">
-              Building Trust, One Project at a Time
+            <h1 className="text-4xl sm:text-5xl font-black text-white font-[var(--font-heading)] mt-2 mb-6">
+              Bridging Athletes{" "}
+              <span className="bg-gradient-to-r from-accent to-accent-secondary bg-clip-text text-transparent">
+                &amp; Creators
+              </span>
             </h1>
-            <p className="text-lg text-white/80 leading-relaxed">
-              E.L. Construction LLC has been serving the Kansas City metro since
-              2013. We are a family-owned company committed to quality
-              craftsmanship, honest pricing, and customer satisfaction.
+            <p className="text-lg text-white/50 leading-relaxed">
+              C1 Productions started with a simple observation: athletes need
+              great content, and talented creators need clients. We are building
+              the platform that makes finding each other effortless.
             </p>
           </div>
         </div>
       </section>
 
-      {/* Story */}
-      <section className="py-20 bg-white">
+      {/* Vision */}
+      <section className="py-24 bg-surface-dark">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-14 items-start">
             <div>
-              <h2 className="text-3xl font-bold text-text-dark mb-6">
-                Our Story
+              <h2 className="text-3xl font-bold text-white font-[var(--font-heading)] mb-6">
+                The Vision
               </h2>
-              <div className="space-y-4 text-gray-600 leading-relaxed">
+              <div className="space-y-4 text-white/50 leading-relaxed">
                 <p>
-                  Josh and Melissa Toye founded E.L. Construction LLC in October
-                  2013 with a simple mission: deliver quality work at fair
-                  prices. What started as a small painting operation has grown
-                  into a full-service construction company serving homeowners,
-                  landlords, and property managers across the Kansas City metro.
+                  In the world of sports, content is everything. Athletes need
+                  highlight reels for recruiting, brands need engaging social
+                  content, and teams need professional event coverage. But finding
+                  the right creator has always been a pain.
                 </p>
                 <p>
-                  Over the past 12+ years, we have built a reputation for
-                  meticulous prep work, clean job sites, and finishes that last.
-                  Our team brings over 60 combined years of experience in
-                  painting, remodeling, and general contracting.
+                  You DM someone, they are unavailable. You ask around, and nobody
+                  knows a good videographer in your area. You scroll through
+                  hashtags hoping to find someone who actually shoots your sport.
+                  It is a broken process.
                 </p>
                 <p>
-                  We carry 2 EPA Certified Lead Renovators on staff, which means
-                  we are qualified and equipped to safely handle work on homes
-                  built before 1978. Safety and compliance are never
-                  afterthoughts here.
+                  C1 Productions fixes that. We are building a marketplace where
+                  athletes can browse verified creators, see their work, read
+                  reviews, compare pricing, and book instantly. And for creators, it
+                  means no more chasing clients. They find you.
                 </p>
               </div>
             </div>
             <div className="space-y-6">
-              <div className="bg-gray-light rounded-xl p-8">
-                <h3 className="text-lg font-bold text-text-dark mb-4">
-                  Company Highlights
+              <div className="bg-white/5 rounded-xl p-8 border border-white/10">
+                <h3 className="text-lg font-bold text-white font-[var(--font-heading)] mb-4">
+                  What We Are Building
                 </h3>
                 <ul className="space-y-3">
                   {[
-                    "Founded October 2013 in Kansas City, MO",
-                    "Owned by Josh and Melissa Toye",
-                    "60+ combined years of team experience",
-                    "2 EPA Certified Lead Renovators on staff",
-                    "BBB A+ rating",
-                    "5.0 rating on Houzz",
-                    "98% recommendation rate on Facebook",
-                    "Uses Sherwin Williams, Benjamin Moore, and Behr",
+                    "A curated marketplace of sports content creators",
+                    "Portfolio and reel hosting for creators",
+                    "Booking and secure payment processing",
+                    "Review and rating system for quality assurance",
+                    "Search and filter by sport, location, and budget",
+                    "Direct messaging between athletes and creators",
+                    "Mobile-first experience for on-the-go booking",
+                    "Creator analytics and earnings dashboard",
                   ].map((item) => (
-                    <li key={item} className="flex items-start gap-3 text-sm text-gray-600">
+                    <li key={item} className="flex items-start gap-3 text-sm text-white/50">
                       <svg
                         className="w-5 h-5 text-accent shrink-0 mt-0.5"
                         fill="none"
@@ -101,52 +104,54 @@ export default function AboutPage() {
       </section>
 
       {/* Values */}
-      <section className="py-20 bg-gray-light">
+      <section className="py-24 bg-primary">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-14">
-            <h2 className="text-3xl font-bold text-text-dark">
-              What Sets Us Apart
+            <h2 className="text-3xl font-bold text-white font-[var(--font-heading)]">
+              Our Principles
             </h2>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
               {
-                title: "Quality Craftsmanship",
+                title: "Creator First",
                 description:
-                  "We never cut corners. Proper surface prep, premium paints, and attention to detail on every single project.",
+                  "We built this for creators. Fair payouts, no hidden fees, and tools that help you grow your business.",
               },
               {
-                title: "Honest Pricing",
+                title: "Quality Over Quantity",
                 description:
-                  "Transparent, detailed estimates with no hidden fees. You know exactly what you are paying for before we start.",
+                  "Every creator on the platform is vetted. Athletes get top-tier content, every single time.",
               },
               {
-                title: "Clear Communication",
+                title: "Transparent Pricing",
                 description:
-                  "We keep you informed every step of the way. Questions get answered fast, and timelines are respected.",
+                  "No surprises. Creators set their own prices. Athletes see the total cost upfront before booking.",
               },
               {
-                title: "Safety First",
+                title: "Community Driven",
                 description:
-                  "With 2 EPA Certified Lead Renovators, we take safety seriously. Fully insured for your peace of mind.",
+                  "Reviews, ratings, and repeat bookings build trust. The best creators rise to the top organically.",
               },
               {
-                title: "Clean Job Sites",
+                title: "All Sports, All Levels",
                 description:
-                  "We respect your home. Daily cleanup, furniture protection, and no mess left behind when we are done.",
+                  "From high school athletes building recruiting profiles to pro teams needing event coverage. Everyone belongs here.",
               },
               {
-                title: "Full-Service Solutions",
+                title: "Built to Scale",
                 description:
-                  "Painting, staining, drywall, remodeling, and more. One trusted contractor for everything your home needs.",
+                  "Starting local, going national. The platform is designed to grow with the sports content industry.",
               },
             ].map((value) => (
               <div
                 key={value.title}
-                className="bg-white rounded-xl p-8 shadow-sm border border-gray-100"
+                className="bg-white/5 rounded-xl p-8 border border-white/10 hover:border-accent/20 transition-colors"
               >
-                <h3 className="font-bold text-text-dark mb-3">{value.title}</h3>
-                <p className="text-gray-600 text-sm leading-relaxed">
+                <h3 className="font-bold text-white mb-3 font-[var(--font-heading)]">
+                  {value.title}
+                </h3>
+                <p className="text-white/50 text-sm leading-relaxed">
                   {value.description}
                 </p>
               </div>
@@ -156,31 +161,35 @@ export default function AboutPage() {
       </section>
 
       {/* CTA */}
-      <section className="py-16 bg-primary text-white text-center">
-        <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-3xl font-bold mb-4">Ready to Start Your Project?</h2>
+      <section className="relative overflow-hidden">
+        <div className="absolute inset-0 bg-gradient-to-r from-accent to-accent-dark" />
+        <div className="absolute inset-0 grid-pattern opacity-20" />
+        <div className="max-w-3xl mx-auto px-4 py-20 relative z-10 text-center">
+          <h2 className="text-3xl font-bold text-white font-[var(--font-heading)] mb-4">
+            Be Part of the Movement
+          </h2>
           <p className="text-white/80 mb-8">
-            Get a free, no-obligation estimate. Call us or fill out the form
-            below.
+            Join the waitlist and be the first to access C1 Productions when we
+            launch. The future of sports content starts here.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
-              href="tel:+18168682299"
-              className="inline-flex items-center justify-center bg-white text-primary px-8 py-4 rounded-lg font-semibold hover:bg-gray-light transition-colors"
+              href="https://instagram.com/c1.prod"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center bg-white/10 hover:bg-white/20 text-white px-8 py-4 rounded-xl font-semibold transition-colors border border-white/20"
             >
-              Call (816) 868-2299
+              Follow @c1.prod
             </a>
             <Link
-              href="/#contact"
-              className="inline-flex items-center justify-center bg-accent hover:bg-accent-dark text-white px-8 py-4 rounded-lg font-semibold transition-colors"
+              href="/#waitlist"
+              className="inline-flex items-center justify-center bg-white text-accent hover:bg-gray-100 px-8 py-4 rounded-xl font-bold transition-colors shadow-xl"
             >
-              Get Free Estimate
+              Join the Waitlist
             </Link>
           </div>
         </div>
       </section>
-
-      <ContactForm />
     </>
   );
 }
